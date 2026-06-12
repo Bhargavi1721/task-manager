@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  /* Fonts */
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+
+  /* Theme variables - Light Mode Default */
+  --bg-app: #f4f6fa;
+  --bg-card: rgba(255, 255, 255, 0.85);
+  --bg-card-hover: rgba(255, 255, 255, 0.95);
+  --border-glass: rgba(99, 102, 241, 0.12);
+  --shadow-glass: 0 8px 32px 0 rgba(31, 38, 135, 0.05);
+  --shadow-hover: 0 12px 40px 0 rgba(31, 38, 135, 0.1);
+  
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #94a3b8;
+  
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --primary-light: rgba(79, 70, 229, 0.08);
+  
+  --secondary: #0ea5e9;
+  --secondary-hover: #0284c7;
+  
+  /* Status Colors */
+  --pending: #e28a05;
+  --pending-bg: rgba(245, 158, 11, 0.1);
+  --inprogress: #2563eb;
+  --inprogress-bg: rgba(59, 130, 246, 0.1);
+  --completed: #059669;
+  --completed-bg: rgba(16, 185, 129, 0.1);
+  
+  /* Priority Colors */
+  --priority-low: #65a30d;
+  --priority-low-bg: rgba(132, 204, 22, 0.1);
+  --priority-medium: #d97706;
+  --priority-medium-bg: rgba(245, 158, 11, 0.1);
+  --priority-high: #dc2626;
+  --priority-high-bg: rgba(239, 68, 68, 0.1);
+  
+  --button-text: #ffffff;
+  --scrollbar-thumb: #cbd5e1;
+  --scrollbar-track: #f1f5f9;
+  
+  --backdrop-blur: blur(16px);
+}
+
+.dark-theme {
+  --bg-app: #090d16;
+  --bg-card: rgba(15, 23, 42, 0.65);
+  --bg-card-hover: rgba(20, 29, 51, 0.75);
+  --border-glass: rgba(255, 255, 255, 0.06);
+  --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+  --shadow-hover: 0 12px 40px 0 rgba(0, 0, 0, 0.45);
+  
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #64748b;
+  
+  --primary: #6366f1;
+  --primary-hover: #4f46e5;
+  --primary-light: rgba(99, 102, 241, 0.12);
+  
+  --secondary: #38bdf8;
+  --secondary-hover: #0ea5e9;
+  
+  --scrollbar-thumb: #1e293b;
+  --scrollbar-track: #090d16;
+  
+  /* High contrast dark status colors */
+  --pending: #f59e0b;
+  --inprogress: #60a5fa;
+  --completed: #34d399;
+  
+  --priority-low: #a3e635;
+  --priority-medium: #fbbf24;
+  --priority-high: #f87171;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  letter-spacing: -0.01em;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
